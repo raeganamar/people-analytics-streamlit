@@ -7,7 +7,7 @@ The goal of this analysis is to understand **key factors that influence employee
 
 ## 🚀 Live Demo
 🔗 **Streamlit App:**  
-(👉 paste link Streamlit Cloud kamu di sini setelah deploy)
+(👉 https://people-analytics-app-fhm9lgc2axzvhwxmb4d45v.streamlit.app/ )
 
 ---
 
